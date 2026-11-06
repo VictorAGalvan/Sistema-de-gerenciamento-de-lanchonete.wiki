@@ -12,6 +12,11 @@ O projeto usa branches para separar a versão com persistência real (SQL, branc
 > Controllers
 ![Controllers](https://github.com/VictorAGalvan/Sistema-de-gerenciamento-de-lanchonete/blob/main/docs/CONTROLLERS_Diagrama.png)
 
+> Models
+![Models](https://github.com/VictorAGalvan/Sistema-de-gerenciamento-de-lanchonete/blob/main/docs/MODELS_Diagrama.png)
+
+> DAO
+![Views](https://github.com/VictorAGalvan/Sistema-de-gerenciamento-de-lanchonete/blob/main/docs/DAO_Diagrama.png)
 
 # Modelo Lógico do Banco de Dados
 
