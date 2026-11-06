@@ -4,14 +4,14 @@ O projeto usa branches para separar a versão com persistência real (SQL, branc
 
 > UML
 
-![Diagrama UML](./docs/diagramaUML-lanchonete.jpg)
+![Diagrama UML](https://github.com/VictorAGalvan/Sistema-de-gerenciamento-de-lanchonete/blob/main/docs/diagramaUML-lanchonete.jpg)
 
 # Modelo Lógico do Banco de Dados
 
 > LOGIC MODEL
 
 
-![LOGIC MODEL](docs/DBlogicModel.png)
+![LOGIC MODEL](https://github.com/VictorAGalvan/Sistema-de-gerenciamento-de-lanchonete/blob/main/docs/DBlogicModel.png)
 
 
 ---
