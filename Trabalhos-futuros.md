@@ -1,0 +1,3 @@
+- Reforçar a camada de segurança do cadastro de clientes.
+- Avaliar a inclusão de padrões de projeto adicionais, o que exige uma reestruturação maior do código e fica para uma próxima iteração, conforme o tempo permitir.
+- Investir em uma interface gráfica mais amigável para o usuário final.
