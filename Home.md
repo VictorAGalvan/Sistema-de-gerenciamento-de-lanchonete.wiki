@@ -1,1 +1,2 @@
-Welcome to the Sistema-de-gerenciamento-de-lanchonete wiki!
+Acesse as informações sobre o projeto na aba lateral.
+Alternativamente, leia o readme.
